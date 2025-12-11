@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #4a4a4a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: #00eaff;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.profile, .bio, .details {
+    background: white;
+    margin: 30px auto;
+    padding: 25px;
+    width: 80%;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+.profile img {
+    width: 140px;
+    border-radius: 50%;
+}
+
+h2 {
+    border-bottom: 2px solid #888;
+    padding-bottom: 5px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table td {
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+}
+
+footer {
+    background: #4a4a4a;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
